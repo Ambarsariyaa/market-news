@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>China Market - Daily Market News</title>
+<style>
+:root{--bg:#f3f5f9;--card:#fff;--text:#1f2937;--muted:#6b7280;--border:#e5e7eb;--sum:#eef4ff;--link:#1d4ed8}
+@media (prefers-color-scheme: dark){
+:root{--bg:#0d1117;--card:#161b22;--text:#e6edf3;--muted:#9aa4b2;--border:#2a313c;--sum:#1b2740;--link:#7db2ff}
+}
+*{box-sizing:border-box}
+body{margin:0;font-family:-apple-system,Segoe UI,Roboto,Arial,sans-serif;background:var(--bg);color:var(--text);line-height:1.5}
+.hero{background:linear-gradient(135deg,#0f172a,#1e3a8a 55%,#0ea5e9);color:#fff;padding:26px 16px 20px}
+.hero-in{max-width:1400px;margin:0 auto}
+.hero h1{margin:0;font-size:28px}
+.hero p{margin:6px 0 4px;opacity:.9}
+.time{font-size:13px;opacity:.75}
+nav{margin-top:14px;display:flex;flex-wrap:wrap;gap:8px}
+nav a{background:rgba(255,255,255,.15);color:#fff;text-decoration:none;padding:6px 14px;border-radius:999px;font-size:14px}
+nav a:hover{background:rgba(255,255,255,.3)}
+.layout{display:grid;grid-template-columns:290px minmax(0,1fr) 310px;gap:16px;max-width:1400px;margin:0 auto;padding:16px}
+.side{background:var(--card);border:1px solid var(--border);border-radius:14px;padding:12px;align-self:start}
+.center{min-width:0}
+@media (max-width:1050px){
+.layout{grid-template-columns:1fr}
+.left{order:2}.right{order:3}.center{order:1}
+}
+section{background:var(--card);border:1px solid var(--border);border-radius:14px;padding:18px;margin:0 0 16px;box-shadow:0 2px 8px rgba(0,0,0,.05)}
+h2{margin:0 0 14px;font-size:22px}
+.cards{display:grid;grid-template-columns:1fr;gap:16px}
+.mcard{display:block;background:var(--card);border:1px solid var(--border);border-top:6px solid var(--c);border-radius:14px;padding:18px;color:inherit;text-decoration:none;box-shadow:0 2px 8px rgba(0,0,0,.05);transition:transform .15s}
+.mcard:hover{transform:translateY(-3px)}
+.mcard h2{margin:4px 0 4px;font-size:26px}
+.mcard p{margin:0 0 12px;color:var(--muted)}
+.flag{font-size:38px}
+.go{display:inline-block;margin-top:6px;color:var(--c);font-weight:700}
+.idx-row{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:14px}
+.idx{flex:1 1 150px;border:1px solid var(--border);border-radius:12px;padding:10px 12px}
+.idx-name{font-size:13px;color:var(--muted)}
+.idx-val{font-size:20px;font-weight:700}
+.chg{font-size:14px;font-weight:600}
+.up{color:#16a34a}.down{color:#dc2626}
+.spark{width:100%;height:36px;margin-top:4px}
+.label{font-size:12px;letter-spacing:.06em;color:var(--muted);text-transform:uppercase;margin:0 0 6px}
+.summary{background:var(--sum);padding:12px 14px;border-radius:10px;margin-bottom:14px}
+ul{list-style:none;margin:0;padding:0}
+li{padding:9px 0;border-bottom:1px solid var(--border)}
+li:last-child{border-bottom:none}
+a{color:var(--link);text-decoration:none}
+details summary{cursor:pointer;color:var(--link);padding:8px 0}
+footer{max-width:1400px;margin:0 auto 40px;padding:0 16px;color:var(--muted);font-size:13px}
+</style></head><body>
+<header class="hero"><div class="hero-in">
+<h1>🇨🇳 China Market</h1>
+<p>Shanghai Composite, Hang Seng and Chinese tech</p>
+<div class="time">Last updated: 16 Dec 2026, 12:53 UTC</div>
+<nav><a href="index.html">🏠 Home</a><a href="india.html">🇮🇳 Indian Market</a><a href="us.html">🇺🇸 US Market</a><a href="china.html">🇨🇳 China Market</a></nav>
+</div></header>
+<div class="layout">
+<aside class="side left"><p class="label">📊 Live prices</p><div id="w-left" class="tradingview-widget-container"></div></aside>
+<main class="center"><section style="border-top:5px solid #dc2626"><h2>🇨🇳 China Market</h2><div class="idx-row"><div class="idx"><div class="idx-name">Shanghai</div><div class="idx-val">3,622.14</div><div class="chg down">▼ 0.29%</div><svg viewBox="0 0 120 36" class="spark"><polyline fill="none" stroke="#dc2626" stroke-width="2" points="0.0,13.6 5.7,16.5 11.4,16.0 17.1,17.7 22.9,24.7 28.6,23.9 34.3,22.4 40.0,34.0 45.7,33.9 51.4,13.0 57.1,2.0 62.9,5.4 68.6,3.1 74.3,3.7 80.0,11.0 85.7,13.9 91.4,7.6 97.1,8.4 102.9,5.5 108.6,9.3 114.3,8.8 120.0,10.5"/></svg></div><div class="idx"><div class="idx-name">Hang Seng</div><div class="idx-val">21,956.81</div><div class="chg down">▼ 1.68%</div><svg viewBox="0 0 120 36" class="spark"><polyline fill="none" stroke="#dc2626" stroke-width="2" points="0.0,2.0 5.7,6.4 11.4,10.2 17.1,18.2 22.9,25.9 28.6,26.4 34.3,29.3 40.0,33.8 45.7,29.2 51.4,20.9 57.1,17.2 62.9,19.0 68.6,21.4 74.3,23.7 80.0,28.4 85.7,27.0 91.4,23.4 97.1,25.3 102.9,25.7 108.6,29.2 114.3,27.3 120.0,34.0"/></svg></div></div><p class="label">AI digest</p><div class="summary">AI summary unavailable today. The headlines are listed below.</div><p class="label">Headlines</p><ul><li><a href="https://news.google.com/rss/articles/CBMiVkFVX3lxTE4wQ0h5ZHd0ekRvZ0R0Ymh0ZWNwaTFWSTdJUlJRdmJRbjNvMDFueFduTjRqOG11Z1dfd3g2VVFsZVVVbk9IZkVmTXE0b2pLX1FOLWxZb3hB?oc=5" target="_blank" rel="noopener">NIO Inc. (9866.HK) Stock Price, News, Quote &amp; History - Yahoo! Finance Canada</a></li><li><a href="https://news.google.com/rss/articles/CBMidkFVX3lxTFA5Q0JETGFTMWhqSVdWMXNwS1BSSWxDeEd2RE5WN3NPaFVaX2g4MlhabXhWSlNUWDdJcUxER2JSQ0JucGtGZTAtQ29WUmtLUXdWTHVDTmdZM1RfMXhiTU5LQWNKSmxRTGJ3SXBUcnEwR1RyZGowbVE?oc=5" target="_blank" rel="noopener">Markets Waver Ahead of Xi-Trump Summit; Shanghai Composite Slips 0.15%, CSI 300 Edges Higher as Optical Communications Stocks Lead Gains - finance.biggo.com</a></li><li><a href="https://news.google.com/rss/articles/CBMi_AFBVV95cUxNWGJObUt1dWZkOG5rQXg5VmJuY1NMQ3BEZGd0ZWtWcUhuTjR1dDhlcDJXYnpkM0I4eU1IV1BGeGtCeWNNMHE3cDl0eGRNUURNdVk3ZUhqSy1Nbm95aEtHT1NpeWNPTWgyVE1VcTAyNDBsbkFHdnFCbm1NdnZoekVTa0pNQjRRRG9Cam9QMW12WmdZRVFCc2NOSWxxcFBxQWxiTjF6di1jS0Y5WmFQR0piRVBNS1lmbTIwV19DWWlaU1d4Yms0SlM4SzRaMjdSM09JczV2RU5FY3FFeWJ1T0hFcHlPRk1SNWdDT3JSNnlDb0ZQN0xtQWkxdzFhVUg?oc=5" target="_blank" rel="noopener">Asian stocks are mixed after losses in major technology stocks deepen on Wall St - Post Register</a></li><li><a href="https://news.google.com/rss/articles/CBMi8AFBVV95cUxOZEpZbm16R3FBVGVvTlplRWtzUVdFcXROSFJQUmhNdzJYeTlVU09SUktHUHJQTWIwT3M3d0F0MlZLakxyMUJvakx4TWxpbHNGaWM0NUFjdnpIV3lVZmF4QU12QmwzOHFkelpCM0R1al82amVIa0Fhd1ZhejU3Q3pCOV9McXI5eExXYnZfcnZzLS1qaWwtX0VtbEZEaWpTMlBiX2FCMS12Zy02N3M4UGx1aWpLdmNLVnAyVGJKSnM0TWlLOXNndlRNRTZkZXBFek1VWWlqWDNxdDlfRjJxd3k0VW9fRG9mUU54ZFAzcVl1U1DSAfYBQVVfeXFMT0pOaDhfZWp0QXE2TDVKNmg3bnIwV3dnWWI5cVcwc3o2UjRrVjcwTTM0WUdOV3BBQ0ZVMXhMMWVsTGpHU3pwS0xSTVJaRFlaSXNoa0Nld0NnY3Q4S1B2dUQ0eV9paUo2Rk9Gc05yUEpabTUwcm05eTBJVTRaeGF5U2d6bWFhREtVbnFYZ1g5bjUwTTNOQTd0cFZXUDJuTmhxMGdENlktWjhyVW5tNjU4Wmw2alNraHF0MzFldkRObUVzaGRCQXpJU21yNG9kREFOQXNUYVFHNldVVl83UktsOGQ4eTEwTFkyYUY5SG9GaS1KYXZJdk5R?oc=5" target="_blank" rel="noopener">China stocks edge higher, Hong Kong shares fall as investors track Trump-Xi meeting - The Economic Times</a></li><li><a href="https://news.google.com/rss/articles/CBMi2gFBVV95cUxQd1I2bWktZlJWbTY5RHlfTzMxT1VMQm9EWGNlWWZ4M3pOTEJZSjJRcTJjNWR0MzZuT1FVNEt6LVY1dExxaFBhSXk3V2lseDdmZE9TdzFIUWVteUdQeHNyOTZiN0o0bmNGQ3MxdExYWEs3cktEZ2JpNW9nUE1iTVNXTjl0VjBYS3FZaHYwUkdOOE9zME9UM2tuWWx6WlpqMlF6V0dDOVRyRkczeGJ0aEpYXzJ0b1Y2cnJHUjRpRUQ1alhNajNFaDJnbVdUZXhob05PUTVhbXhRWFZMQdIB2gFBVV95cUxOZlpjVm1hU1dyMlhwNVN3UXgtblVqS3VjMm93ODdBeTE1YTgxQ2MyS3R0bTVoQjRsVWFWMVlLb2pGREVoYjA1MmE4cC1WU3g4MFhNU2k4MGgwVW9kdUdiTnJCc2FKcHNwYUFEY0RZMUNMWXNHMGxxOTQyQXNGUVItX2o5MWZ2VWJsWl9odXFRcHUxcHFmUy1nOGJqTW9tOEo4b2dpUmZkVElIa095ZkE0MUp1QVAzSEljNUdXdmNwZ3FzSW0zSVBjVEN2OVJQQmhkelBwTzBYbkRLdw?oc=5" target="_blank" rel="noopener">Big Short trader: China tech firms valued lower than Depression stocks - South China Morning Post</a></li><li><a href="https://news.google.com/rss/articles/CBMihwFBVV95cUxQcFJmRUdxT0w4WVVoLU5iRjRUN0NJTTFVLVhNVlhiZlNoWFF0SXFYem9LdE5PRW84SnhUdXpIdzQ0cHJSRzd4U2hKd0h2czVOR3VOMGwxNGx3MmRVQ0hfWjVFa0loOUc4Sk1wa1VwTzBVTXZWd3JJTW9laVpWMUk3ZUhBZjdwbFE?oc=5" target="_blank" rel="noopener">Trump-Xi meeting, rate hikes weigh on markets - 香港電台新聞網</a></li><li><a href="https://news.google.com/rss/articles/CBMi-gFBVV95cUxNUExKaXNaTWxhOV9OZi10NElKMzZWelBRMFcwOEpnTi1qalh4Tnl6R285a2l4N1Z5RUdlWi1sak13eV9LNTJ2ZVd3TnZYYllLVXpQV0tEWUtCc05BNVFSQ2JfWEtFWFVLUWZ3a2RtS2YwUU9hZEh1MmExOUR2QUZ6cXdlNHB0NmJza1Q2NU5vU3o1T1dFNlAzR2paVmtYZ2xRcFdONktlRkdNYnFaVmN6bWdnLWIwMUQ0aG1kc0VTcmhIQXZiZ3B2clZQVGYzMzhiNkt3cHhnQ1NKZ1JlczJYOUdPdjIxSnFDcS1odFNqQmtoeGU0cXJOWkVB?oc=5" target="_blank" rel="noopener">Asian stocks are mixed after losses in major technology stocks deepen on Wall St - Cecil Daily</a></li><li><a href="https://news.google.com/rss/articles/CBMiVkFVX3lxTE4xeFdzT1RpV0RhTXBpR0k2anBDZlYyQ0IwU0hXUEhPdmdHTEpJbjlWUnN2RHlhMENMbzN3b05lMURWWlBVN21aS2VBN1NTc1BVcDZLWFRR0gFWQVVfeXFMTjF4V3NPVGlXRGFNcGlHSTZqcENmVjJDQjBTSFdQSE92Z0dMSkluOVZSc3ZEeWEwQ0xvM3dvTmUxRFZaUFU3bVpLZUE3U1NzUFVwNktYVFE?oc=5" target="_blank" rel="noopener">China stocks edge up, HK dips as investors focus on US-China talks - Business Recorder</a></li></ul><details><summary>More headlines</summary><ul><li><a href="https://news.google.com/rss/articles/CBMiVkFVX3lxTE1CUlluZElJMU5yVnpGTTRRT2drRWVvRjVKcjhfdTdNTWxrdS0ycE5YM0ZNQklZT3lRZHdSLVB2SVF4TURENjFEa0lZTEtoc3I0dUNwTnpn?oc=5" target="_blank" rel="noopener">Baidu, Inc. (9888.HK) Stock Price, News, Quote &amp; History - Yahoo! Finance Canada</a></li><li><a href="https://news.google.com/rss/articles/CBMiekFVX3lxTE5xSkxpVEk3cEpHaHo1RXdGUEpsQVB3cFVmcW1OdF9xSFpFQTNVejV1WTJxVVVvamxWa2JkaWFBNURPZkEzSXdxZ3NOeG83OXZzRHc5VGgwWVNBdzFoN2w4SGV4ZFFDbWxPbURBaE5aZGZIdTU2YTByZnVB?oc=5" target="_blank" rel="noopener">FTSE 100 Set to Fall as Wall Street Slides - Share Talk</a></li><li><a href="https://news.google.com/rss/articles/CBMivwFBVV95cUxNNVRLZWVySU5YM1RtMTRKX3dOdEFhY3BqZzV3b1VQSHU2VnktMUh0NnFIek11ZkZfVFJ1dTdQVlB4b2lCQ1VYa2YtWWcweWt3NDlCU05Vak9TNnR0SXQxaXFTWGZiZnd4RlZJeEhHWDhBb2lGVU92elc0RmI5X1IxNzRLald2RHVNQS1RQnhmOG5wVW9nLWZmRnYzT2hfcXc2Qnotamd5MUpFSzV6OHpkUE54STJWQ3k5X2tlZkROWQ?oc=5" target="_blank" rel="noopener">China&#x27;s 10-year yield hits record low, and Bank of America flags recession risk - CoinDesk</a></li><li><a href="https://news.google.com/rss/articles/CBMizgFBVV95cUxPREtNRDcyTEZVMUYybC1HQzBSSVZnNENJbXZ3d0ZFQzBkTXdMQTFZWVRrQTdyTWlGaE1iVzNPMTFGSVNHRmU4VEVhYkI1MUFPdVRMUU04ZDBhQ3phQm1xM016NWQ5QlFHQUtramV6bDh6bG53TEQ2ZVQ0MGhaeGdnSGlfdk1iNEZjSVRtUzVtc0RoV2JPaGJsMTlvTHlpX1ZXWjR3Rjh4Q3RBamhXelc1Z0stWkphanViaTdVSDJaSTNpX3BCcl95b1hDY3Npdw?oc=5" target="_blank" rel="noopener">For the first time in 10 years, BofA has listed a recession in China among the top risks for investors - Oninvest</a></li><li><a href="https://news.google.com/rss/articles/CBMi2AFBVV95cUxQNFJ0dVQtSVo1bHJPd2t0RUVYY0dSS0h4ckhqSW1KbU9ZcEczQUppblVJU1NpaFlFZ0stY0lsazk1RlVXclg1d2R3aGNTR2xFa202UVBGWG51QkgwS0dFeWg5czdSckh2WjZ0TTYyNmQ0ZV9LR3JlMEFPa05PRFRxMzRyM011dVA1VWVCUVg1Z3VUU2oxUlYtVjhiRWVsSHpNSDVoZF8yRElyb2ptakNwMTFZaVJ5dFIzak82YUU2OG9aU1NPTEdJR0lzMDI3YVNuT24wVFVTODg?oc=5" target="_blank" rel="noopener">China stocks edge up, Hong Kong shares dip as investors focus on US-China talks - Free Malaysia Today</a></li><li><a href="https://news.google.com/rss/articles/CBMimwFBVV95cUxQUmlSVXhyVnRiMlY2bl9WdjJiRWEyU3BSR3poUjNNRWM4Z0c5T0FNVXFoVEJyQUROc193cnpsY296Y1lKSUpVVmtnTWpTOV8xZ0U5TWQyMlRqeUpzaVlqOGpFUWVCTkxWa0JrZGNUVHhiM3F4SHNHYVVNenk0eFhDSC1aaDFfYW5iYjEtNEJLTGNSdVhFSmk0QzMxNA?oc=5" target="_blank" rel="noopener">Chinese medicine maker JPJ TCM falls in Hong Kong debut after $24 million IPO - Yahoo Finance</a></li><li><a href="https://news.google.com/rss/articles/CBMisgFBVV95cUxQb1I5WG5ialdkNWRTWmxKWmZqUW5YVFNfMk5EVjlEWEEyU1hzSUxYTGVPV09ld3BMazFVWmZKSGNtVzlGMEZaMngyZE5INURtaWs2dnJ1VHBPaWJmeDN3OTNYRmJncHRCUy1qLUF3cXBCYXYzS19SbThKdDBLalRHLWEwYVh5Ql84VTJTQzN4RG56SmJtV2VjMEFNWElLUGV0SVUtcWcyRWhQUjBYcjBiTXZR?oc=5" target="_blank" rel="noopener">Bank of Singapore launches AI engine to analyse over 16,000 stocks - China Labour Bulletin</a></li><li><a href="https://news.google.com/rss/articles/CBMiugFBVV95cUxPTk1vLUhnWGtGeTFvMWsydWZ6NG9WMzAxMUZnUWVSVGdEWlU0c2xRdzVpSmVGbDVla1ZJOFdoZ2d5SWpVX2Itc3FEbGJ5Mk1BcTRuZl9NNVgwVmVHRTJxRW5jYS1YekR5YVVibU5QY25OczA0TTlBc1pIbW82bmJsR1Jlem1pMFRnaWl6cnpNNUFzVmFrZllKVjRVZkw2aFc4cE1YZWtjSWtfYk5UWU9scVNRWWEyQ3VSTnc?oc=5" target="_blank" rel="noopener">China stocks wobble, HK dips as investors focus on US-China talks - The Standard (HK)</a></li><li><a href="https://news.google.com/rss/articles/CBMiqgFBVV95cUxQU0pZdmM0bHVOUy1UYm43a3QtZVlNQTVHTEtHN2RueTNHVFN6VURyRWE2MkktdzhfcnBPQmpYbVZVMk14MEZHRlFBYkdWZHJ3MkU1WWdHa1o5MVVFVHBHOXlmd2NOckVVWnhjSUVtY2ZWRm90dFhUSGVDSV9JeVF6Ujg0MnhHTjJpaTZzbEhTQW84MUtGazdybnkzSmFnaDdCSkFJNzFlQnd5dw?oc=5" target="_blank" rel="noopener">WeChat Switches on &#x27;Voice Clarity Enhancement&#x27; Feature - AAstocks</a></li><li><a href="https://news.google.com/rss/articles/CBMiiwFBVV95cUxNS1lSZVB3QWFpTGgtUHdoTmUzWEZLRWotaXJfNnhWN0hGUUdpaHlDZXBDTzI1c2FaXzJIVGJ0R2J1dW5xTFBacnRTblhHakFkU191T1RiZ1UtazEwMVVFX21KcXdjZWdfMVQxWldITWJDVHRjY1lNVjZuNG5uaGllQmZueTZNejBtalpj?oc=5" target="_blank" rel="noopener">Hong Kong stocks close lower - 巴士的報</a></li></ul></details></section></main>
+<aside class="side right"><p class="label">📰 Live market news</p><div id="w-right" class="tradingview-widget-container"></div></aside>
+</div>
+<footer>Headlines and digest are auto-generated once a day. Live panels are by TradingView and may be delayed. Not financial advice.</footer>
+<script>
+(function () {
+  var dark = window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches;
+  var widgets = [{"id": "w-left", "src": "https://s3.tradingview.com/external-embedding/embed-widget-market-quotes.js", "config": {"width": "100%", "height": 640, "symbolsGroups": [{"name": "Indices", "symbols": [{"name": "SSE:000001", "displayName": "Shanghai Composite"}, {"name": "SZSE:399001", "displayName": "Shenzhen Component"}, {"name": "HSI:HSI", "displayName": "Hang Seng"}]}, {"name": "Top stocks", "symbols": [{"name": "HKEX:700", "displayName": "Tencent"}, {"name": "HKEX:9988", "displayName": "Alibaba"}, {"name": "HKEX:1211", "displayName": "BYD"}, {"name": "HKEX:3690", "displayName": "Meituan"}, {"name": "HKEX:1810", "displayName": "Xiaomi"}]}], "showSymbolLogo": true, "isTransparent": true, "locale": "en"}}, {"id": "w-right", "src": "https://s3.tradingview.com/external-embedding/embed-widget-timeline.js", "config": {"displayMode": "regular", "width": "100%", "height": 640, "isTransparent": true, "locale": "en", "feedMode": "symbol", "symbol": "HSI:HSI"}}];
+  widgets.forEach(function (w) {
+    var box = document.getElementById(w.id);
+    if (!box) { return; }
+    var inner = document.createElement("div");
+    inner.className = "tradingview-widget-container__widget";
+    box.appendChild(inner);
+    w.config.colorTheme = dark ? "dark" : "light";
+    var s = document.createElement("script");
+    s.src = w.src;
+    s.async = true;
+    s.innerHTML = JSON.stringify(w.config);
+    box.appendChild(s);
+  });
+})();
+</script>
+</body></html>
