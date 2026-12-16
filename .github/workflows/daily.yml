@@ -17,7 +17,7 @@ jobs:
         with:
           python-version: "3.12"
       - name: Install tools
-        run: pip install feedparser google-genai
+        run: pip install feedparser google-genai yfinance
       - name: Build the news page
         run: python fetch_news.py
         env:
